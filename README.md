@@ -158,12 +158,17 @@
 
 #### 💰 套餐 & 价格
 
-| 套餐类型 | 流量 | 价格 | 支持设备 | 价格徽章 |
-| :--- | :--- | :--- | :--- | :--- |
-| **Trojan Lite** | 100 G | ￥99.00 RMB | 5 台设备限制 | 年付 ![价格](https://img.shields.io/badge/价格-99-yellow) |
-| **Trojan Pro** | 500 G | ￥499.00 RMB | 无设备限制 | 年付 ![价格](https://img.shields.io/badge/价格-499-yellow)|
+| 套餐名称 | 订阅时长 | 月均价格 | 总价 | 节省/优惠 | 每月流量 | 支持设备       | 线路/协议                      | 价格徽章                                     |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **探春** | 1 年  | ￥8.25  | ￥99  | -          | 100G   | 最多 5 台     | CN2 GIA + BGP / Trojan Lite | 年付 ![价格](https://img.shields.io/badge/价格-99-yellow) |
+| **探春** | 2 年  | ￥7.83  | ￥188 | 节省 ￥10 (5%) | 100G   | 最多 5 台     | CN2 GIA + BGP / Trojan Lite | 年付 ![价格](https://img.shields.io/badge/价格-188-yellow) |
+| **探春** | 3 年  | ￥7.44  | ￥268 | 节省 ￥29 (10%) | 100G   | 最多 5 台     | CN2 GIA + BGP / Trojan Lite | 年付 ![价格](https://img.shields.io/badge/价格-268-yellow) |
+| **寻梅** | 1 年  | ￥41.58 | ￥499 | -          | 500G   | 无设备限制   | Trojan Pro                   | 年付 ![价格](https://img.shields.io/badge/价格-499-yellow)|
+| **寻梅** | 2 年  | ￥37.46 | ￥899 | 节省 ￥99 (10%) | 500G   | 无设备限制   | Trojan Pro                   | 年付 ![价格](https://img.shields.io/badge/价格-899-yellow)|
+| **寻梅** | 3 年  | ￥33.28 | ￥1198| 节省 ￥299 (20%) | 500G   | 无设备限制   | Trojan Pro                   | 年付 ![价格](https://img.shields.io/badge/价格-1198-yellow)|
 
-<img width="2016" height="976" alt="一枝红杏加速器" src="https://github.com/user-attachments/assets/e477f6a2-931d-4173-94a7-c69a0e20b1ce" />
+<img width="1200" height="729" alt="一枝红杏" src="https://github.com/user-attachments/assets/c102c349-3b53-478e-a64d-bc69d88c3b08" />
+
 
 #### 长期优惠活动
 
