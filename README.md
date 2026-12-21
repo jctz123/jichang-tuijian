@@ -6,7 +6,7 @@
 
 **最新机场公告**
 > 1. Cyberguard机场 12月特惠福利活动 → [Cyberguard机场官网](https://go2lk.pages.dev/a64sw2)
-> 2. 咕嘎云机场双十二优惠码2026年全场7折，Basic套餐享85折！→ [咕嘎云机场官网](https://go2lk.pages.dev/dq27tj)
+> 2. 红杏云全新升级专享优惠！ → [红杏云机场官网](https://go2lk.pages.dev/xmjwtx)
 
 ## 📚 目录
  - [一、2026最新十大机场推荐](#2026最新十大机场推荐)
@@ -168,7 +168,6 @@
 | **寻梅** | 3 年  | ￥33.28 | ￥1198| 节省 ￥299 (20%) | 500G   | 无设备限制   | Trojan Pro                   | 年付 ![价格](https://img.shields.io/badge/价格-1198-yellow)|
 
 <img width="1200" height="729" alt="一枝红杏" src="https://github.com/user-attachments/assets/c102c349-3b53-478e-a64d-bc69d88c3b08" />
-
 
 #### 长期优惠活动
 
