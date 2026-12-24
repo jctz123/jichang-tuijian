@@ -6,8 +6,9 @@
 
 **最新机场公告**
 > 1. 肥猫云机场双旦迎新盛典，跨年特惠限时开启, 最高8折优惠！→ [肥猫云机场官网](https://go2lk.pages.dev/um2wxw)
-> 2. Cyberguard机场 12月特惠福利活动 → [Cyberguard机场官网](https://go2lk.pages.dev/a64sw2)
-> 3. 红杏云全新升级专享优惠！ → [红杏云机场官网](https://go2lk.pages.dev/xmjwtx)
+> 2. Cyberguard机场12月特惠福利活动 → [Cyberguard机场官网](https://go2lk.pages.dev/a64sw2)
+> 3. 红杏云全新升级专享优惠，享8.8折优惠！ → [红杏云机场官网](https://go2lk.pages.dev/xmjwtx)
+> 4. 2026赔钱机场双旦活动来袭，享7折优惠！→ [赔钱机场官网](https://赔钱.com/#/register?code=RJXPmRBE)
 
 ## 📚 目录
  - [一、2026最新十大机场推荐](#2026最新十大机场推荐)
@@ -473,7 +474,7 @@
 🔹 基本信息
 - 机场名称：赔钱机场
 - 官网 / 注册：🔗 [赔钱机场官网](https://赔钱.com/#/register?code=RJXPmRBE)
-- Telegram / 联系：工单系统
+- Telegram / 联系：https://t.me/peiqianjichang1
 - 开通时间：2020 年
 - 协议支持：Shadowsocks / Trojan / Vmess
 - 节点数量：节点数
@@ -507,6 +508,12 @@
 | 一大口 | 6000GB | ¥88.99 | 30 | -  |
 | 至尊订阅 | 20000GB | ¥228.80 | 40 | - |
 | 顶级王冠 | 99999GB | ¥688.00 | 300 | - |
+
+### **2026赔钱机场双旦活动来袭！**
+
+- **优惠码**：`恭喜通关2026`
+- **折扣程度**：7折
+- **截止时间**：2027年1月3日23点59分
 
 <img width="2864" height="1534" alt="赔钱机场" src="https://github.com/user-attachments/assets/32f2d9d4-725e-4b8a-8877-7f9d65ba0cd9" />
 
