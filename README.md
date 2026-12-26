@@ -9,6 +9,7 @@
 > 2. Cyberguard机场12月特惠福利活动 → [Cyberguard机场官网](https://go2lk.pages.dev/a64sw2)
 > 3. 红杏云全新升级专享优惠，享8.8折优惠！ → [红杏云机场官网](https://go2lk.pages.dev/xmjwtx)
 > 4. 2026赔钱机场双旦活动来袭，享7折优惠！→ [赔钱机场官网](https://赔钱.com/#/register?code=RJXPmRBE)
+> 5. 咕嘎云2026-2027双旦限时优惠, 享8折优惠! → [咕嘎云官网](https://go2lk.pages.dev/dq27tj)
 
 ## 📚 目录
  - [一、2026最新十大机场推荐](#2026最新十大机场推荐)
